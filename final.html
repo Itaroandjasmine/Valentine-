@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Always You ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 120px;
+      background: linear-gradient(135deg, #ffeef2, #ffd1dc, #ffc0cb);
+      color: #8b004f;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 60px;
+      color: #c71585;
+      margin-bottom: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .final-message {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.6);
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 42px;
+      margin-top: 50px;
+      color: #ff1493;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #ff69b4; }
+      to { text-shadow: 0 0 20px #ff1493; }
+    }
+
+    .hearts {
+      position: absolute;
+      top: -10px;
+      font-size: 24px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>I Choose You 💍</h1>
+
+  <div class="final-message">
+    Today, tomorrow, and every day after 
+    I choose you.<br><br>
+
+    In every lifetime, in every universe,
+    it will always be you.<br><br>
+
+    No matter what changes,  
+    no matter where life takes us,  
+    my heart will always find its way back to you. 
+  </div>
+
+  <h2>Happy Valentine’s Day PRINCESS ❤️</h2>
+
+  <script>
+    // Floating hearts effect
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("hearts");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+
+    setInterval(createHeart, 400);
+  </script>
+
+</body>
+</html>

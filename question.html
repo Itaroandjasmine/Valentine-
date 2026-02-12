@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quick Question 👀</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #ffe4e1, #ffd1dc);
+      padding: 100px;
+      color: #8b004f;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 45px;
+      color: #c71585;
+      margin-bottom: 40px;
+    }
+
+    .question-box {
+      background: rgba(255, 255, 255, 0.6);
+      padding: 40px;
+      border-radius: 25px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+    }
+
+    button {
+      padding: 15px 40px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      margin: 20px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      font-weight: bold;
+    }
+
+    .yes-btn {
+      background: #ff69b4;
+      color: white;
+    }
+
+    .yes-btn:hover {
+      background: #ff1493;
+      transform: scale(1.1);
+    }
+
+    .no-btn {
+      background: #ffc0cb;
+      color: #8b004f;
+    }
+
+    .no-btn:hover {
+      background: #ffb6c1;
+      transform: scale(1.1);
+    }
+
+    .hearts {
+      font-size: 28px;
+      margin-bottom: 20px;
+      animation: float 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hearts">💖 💕 💘 💞</div>
+
+  <h1>Do you remember how we met? 🥺</h1>
+
+  <div class="question-box">
+    I mean obviously we met at the uni, but do you remeber 
+    how we used to talk and make each other angry for no reason.
+  </div>
+
+  <br>
+
+  <a href="yes-memory.html">
+    <button class="yes-btn">YES 😍</button>
+  </a>
+
+  <a href="no-memory.html">
+    <button class="no-btn">NO 😒</button>
+  </a>
+
+</body>
+</html>
